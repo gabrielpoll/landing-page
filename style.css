@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Roboto, sans-serif;
+}
+
+.top {
+    height: 100vh;
+    background-color: #1F2937;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+ul {
+    display: flex;
+    gap: 16px;
+    list-style-type: none;
+    margin: 0;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 400px;
+}
+
+
+.header-logo {
+    font-size: 24px;
+    font-weight: bolder;
+    color: #F9FAF8;
+}
+
+.header-body {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 400px;
+    height: 80vh;
+    align-items: center;
+    gap: 22px;
+
+}
+
+.info-left {
+    width: 40vh;
+}
+
+.header-image {
+    height: 30vh;
+}
+
+.header-title {
+    font-size: 48px;
+    font-weight: 900;
+    margin: 0;
+    color: #F9FAF8;
+}
+
+.header-info {
+    font-size: 18px;
+    color: #E5E7EB;
+
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+button.header-button {
+    background: royalblue;
+    border: 1px solid royalblue;
+    color: white;
+}
+
+
+
+
+
+.mid-one {
+    height: 80vh;
+    color: #1F2937;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mid-one-title {
+    font-size: 36px;
+    font-weight: 900;
+}
+
+.image-one,
+.image-two,
+.image-three,
+.image-four {
+    width: 400px;
+    height: 400px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    font-size: 20px;
+}
+
+.mid-images img {
+    height: 300px;
+    width: 300px;
+    border-radius: 20px;
+    border: 6px solid rgb(16, 186, 238);
+}
+
+
+
