@@ -115,3 +115,76 @@ button.header-button {
 
 
 
+.mid-two {
+    height: 80vh;
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.mid-two .phrase {
+    font-size: 36px;
+    color: #1F2937;
+    font-style: italic;
+    width: 40%;
+}
+
+.autor-phrase {
+    margin-left: 600px;
+    font-weight: bold;
+}
+
+
+.mid-three {
+    height: 30vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mid-three .container {
+    background-color: #3882f6;
+    padding: 40px 150px;
+    color: white;
+    display: flex;
+    flex-flow: row wrap;
+    height: 40px;
+    gap: 72px;
+    border-radius: 10px;
+}
+
+.sign-up-text {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.sign-up-subtext {
+    font-style: italic;}
+
+.sign-up-button {
+    background-color: #3882f6;
+    border: 2px solid white;
+    color: white;
+    margin-left: 20px;
+    font-size: 18px;
+    padding: 0px 25px;
+}
+
+.footer {
+    height: 8vh;
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-text {
+    color: white;
+    font-weight: bold;
+}
+
+
+
